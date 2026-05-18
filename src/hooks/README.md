@@ -1,0 +1,6 @@
+# O que iremos colocar nessa pasta? 
+### Aqui iremos armazenar os hooks, mas o que seria hooks? 
+
+temos 3 definições para o hooks, podemos colocar ele no desenvolvimento do site por exemplo: colocar um slide/banner no topo e filters que seria para modificar cor de texto antes dele aparecer. 
+>Agora na outra utilidade do hooks podemos utiliza-lo como um Webhooks na integração entre sistems por exemplo: ele funciona como se fosse um aviso automatizado em tempo real, podemos sitar o mercado pago se o seu cliente faz um pagamento inves dele ficar perguntando o tempo todo para o cliente se ele pagou o boleto, ele envia como se fosse um gatilho avisando o e commerce que o pagamento foi aprovado ou reprovado, após isso ele avisa que o produto pode ser liberado para entrega.
+>Podemos utilizar também no desing e conteúdo do site, ele vai funcionar como um elemento visual ou textual projetado para capturar a atenção imediata do usuário, por exemplo: ele vai ser um titulo chamativo, uma oferta irrestivel ou a primeira frase de um banner de destaque, onde ele ficara posicionado? ficara posicionada no topo da pagina o objetivo dele é justamente "pescar" o visitante nos primeros segundo após entrar no site. 

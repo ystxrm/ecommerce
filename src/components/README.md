@@ -1,0 +1,2 @@
+# O que iremos colocar nessa pasta? 
+### Aqui colocaremos componentes reutilizáveis para não necessitar ficar copiando o mesmo codigo gigante (isso e uma boa pratica pois deixa o codigo mais limpo) então iremos armazenar botões, inputs, badges, header, footer, sidebar é alguns componentes maiores compartilhados. 
