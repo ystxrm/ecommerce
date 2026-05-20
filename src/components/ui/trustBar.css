@@ -1,0 +1,38 @@
+.trustbar {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 28px 0;
+}
+
+.trustbar__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.trustbar__item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.trustbar__icon {
+  flex-shrink: 0;
+}
+
+.trustbar__title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 4px;
+}
+
+.trustbar__desc {
+  font-size: 12px;
+  color: #777;
+  margin: 0;
+  line-height: 1.4;
+}

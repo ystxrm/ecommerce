@@ -1,0 +1,131 @@
+.hero {
+  background: #1a1a1a;
+  position: relative;
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  padding: 60px 80px;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  right: -60px;
+  top: -60px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(245,166,35,0.18) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.hero__content {
+  max-width: 480px;
+  z-index: 1;
+}
+
+.hero__tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #f5a623;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.hero__title {
+  font-size: 42px;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1.15;
+  margin: 0 0 16px;
+  letter-spacing: -0.5px;
+}
+
+.hero__title span {
+  color: #f5a623;
+}
+
+.hero__subtitle {
+  font-size: 15px;
+  color: #aaa;
+  line-height: 1.6;
+  margin: 0 0 32px;
+}
+
+.hero__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #f5a623;
+  color: #1a1a1a;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.hero__btn:hover {
+  background: #e09410;
+  transform: translateY(-1px);
+}
+
+.hero__badge {
+  position: absolute;
+  right: 80px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #111;
+  border-radius: 12px;
+  padding: 20px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 1;
+}
+
+.hero__badge-pre {
+  font-size: 13px;
+  color: #aaa;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.hero__badge-pct {
+  font-size: 56px;
+  font-weight: 900;
+  color: #f5a623;
+  line-height: 1;
+}
+
+.hero__badge-off {
+  font-size: 20px;
+  font-weight: 800;
+  color: #fff;
+}
+
+.hero__dots {
+  position: absolute;
+  bottom: 24px;
+  left: 80px;
+  display: flex;
+  gap: 8px;
+}
+
+.hero__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #444;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+  padding: 0;
+}
+
+.hero__dot--active {
+  background: #f5a623;
+}
