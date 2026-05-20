@@ -1,0 +1,155 @@
+*{
+margin-top: 0;
+margin-left: 0;
+margin-right: 0;
+}
+
+.header {
+  background-color: #1a1a1a;
+  width: 100%;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+.header__top {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 32px;
+  border-bottom: 1px solid #2e2e2e;
+}
+
+/* Logo */
+.header__logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  white-space: nowrap;
+  letter-spacing: -0.5px;
+}
+
+.header__logo span {
+  color: #f5a623;
+}
+
+
+.header__search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  background-color: #2c2c2c;
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: 520px;
+}
+
+.header__search-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #e0e0e0;
+  font-size: 14px;
+  padding: 10px 16px;
+}
+
+.header__search-input::placeholder {
+  color: #888;
+}
+
+.header__search-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #888;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s;
+}
+
+.header__search-btn:hover {
+  color: #ffffff;
+}
+
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-left: auto;
+}
+
+.header__action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: #cccccc;
+  text-decoration: none;
+  font-size: 12px;
+  transition: color 0.2s;
+}
+
+.header__action:hover {
+  color: #ffffff;
+}
+
+.header__action-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header__badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background-color: #f5a623;
+  color: #1a1a1a;
+  font-size: 10px;
+  font-weight: 700;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+/* ---- Nav bar ---- */
+.header__nav {
+  padding: 0 32px;
+}
+
+.header__nav-list {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header__nav-link {
+  display: block;
+  padding: 12px 14px;
+  color: #aaaaaa;
+  text-decoration: none;
+  font-size: 14px;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.header__nav-link:hover {
+  color: #ffffff;
+}
+
+.header__nav-link--active {
+  color: #f5a623;
+  border-bottom-color: #f5a623;
+}
