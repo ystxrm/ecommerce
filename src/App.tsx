@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Header from "./components/layout/header";
 import Home from "./pages/home/index";
 import "./App.css";
+import Footer from "./components/layout/footer";
 
 // Páginas placeholder — substitua pelo conteúdo real de cada uma
 const Categorias = () => <main style={{padding:"40px",textAlign:"center"}}><h1>Categorias</h1></main>;
@@ -21,6 +22,7 @@ function App() {
         <Route path="/lancamentos"  element={<Lancamentos />} />
         <Route path="/sobre"        element={<Sobre />} />
       </Routes>
+      <Footer />
     </BrowserRouter>
   );
 }

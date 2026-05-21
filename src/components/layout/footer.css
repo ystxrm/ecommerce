@@ -1,0 +1,100 @@
+.footer {
+  background: #1a1a1a;
+  padding: 40px 0;
+}
+
+.footer__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.footer__newsletter {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer__news-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 6px;
+}
+
+.footer__news-desc {
+  font-size: 13px;
+  color: #888;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.footer__email {
+  display: flex;
+  gap: 0;
+  flex: 1;
+  min-width: 280px;
+}
+
+.footer__email input {
+  flex: 1;
+  background: #2c2c2c;
+  border: none;
+  outline: none;
+  color: #e0e0e0;
+  font-size: 14px;
+  padding: 12px 16px;
+  border-radius: 8px 0 0 8px;
+}
+
+.footer__email input::placeholder {
+  color: #666;
+}
+
+.footer__email button {
+  background: #f5a623;
+  color: #1a1a1a;
+  border: none;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+
+.footer__email button:hover {
+  background: #e09410;
+}
+
+.footer__social {
+  flex-shrink: 0;
+}
+
+.footer__social-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  margin: 0 0 10px;
+}
+
+.footer__social-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.footer__social-icon {
+  color: #888;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s;
+}
+
+.footer__social-icon:hover {
+  color: #f5a623;
+}
