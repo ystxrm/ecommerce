@@ -19,7 +19,6 @@
   pointer-events: none;
 }
 
-/* Left */
 .deal-of-day__left {
   display: flex;
   flex-direction: column;
@@ -87,7 +86,6 @@
   line-height: 1;
 }
 
-/* Center image */
 .deal-of-day__center {
   position: relative;
   display: flex;
@@ -123,7 +121,6 @@
   50% { transform: translateY(-8px); }
 }
 
-/* Right */
 .deal-of-day__right {
   display: flex;
   flex-direction: column;
