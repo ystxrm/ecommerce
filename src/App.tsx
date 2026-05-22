@@ -5,6 +5,7 @@ import Home from "./pages/home/index";
 import "./App.css";
 import Footer from "./components/layout/footer";
 import Categorias from "./pages/categories/index";
+import Ofertas from "./pages/offers";
 
 
 
@@ -15,7 +16,7 @@ function App() {
       <Routes>
         <Route path="/"             element={<Home />} />
         <Route path="/categorias"   element={<Categorias />} />
-        {/* <Route path="/promocoes"    element={<Promocoes />} /> */}
+        <Route path="/ofertas"    element={<Ofertas />} /> 
         {/* <Route path="/lancamentos"  element={<Lancamentos />} /> */}
         {/* <Route path="/sobre"        element={<Sobre />} /> */}
       </Routes>
