@@ -1,0 +1,19 @@
+.blog-page__body {
+  display: flex;
+  gap: 36px;
+  padding: 48px 80px;
+  background: #fff;
+  align-items: flex-start;
+}
+
+.blog-page__main {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .blog-page__body {
+    flex-direction: column;
+    padding: 24px 16px;
+  }
+}

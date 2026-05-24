@@ -1,0 +1,29 @@
+.blog-trust {
+  background: #fafafa;
+  border-top: 1px solid #eee;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 28px 80px;
+  gap: 24px;
+}
+
+.blog-trust__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.blog-trust__icon { color: #888; flex-shrink: 0; }
+
+.blog-trust__text { display: flex; flex-direction: column; gap: 3px; }
+
+.blog-trust__title { font-size: 13px; font-weight: 700; color: #1a1a1a; }
+
+.blog-trust__desc { font-size: 12px; color: #888; line-height: 1.4; }
+
+@media (max-width: 900px) {
+  .blog-trust { grid-template-columns: repeat(2, 1fr); padding: 20px 16px; }
+}
+@media (max-width: 480px) {
+  .blog-trust { grid-template-columns: 1fr; }
+}

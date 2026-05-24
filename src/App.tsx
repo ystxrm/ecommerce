@@ -7,6 +7,7 @@ import Ofertas from "./pages/offers";
 import Lancamentos from "./pages/lancamentos";
 import Footer from "./components/layout/footer";
 import BestSellers from "./pages/bestSellers";
+import Blog from "./pages/blog";
 
 
 
@@ -21,6 +22,7 @@ function App() {
         <Route path="/ofertas"    element={<Ofertas />} /> 
          <Route path="/lancamentos"  element={<Lancamentos />} /> 
          <Route path="/mais-vendidos"        element={<BestSellers />} />
+         <Route path="/blog"        element={<Blog />} />
       </Routes>
       <Footer />
     </BrowserRouter>
