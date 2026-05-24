@@ -1,0 +1,184 @@
+.launches-hero {
+  background: #0d0d0d;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 64px 80px;
+  min-height: 360px;
+  position: relative;
+  overflow: hidden;
+}
+
+.launches-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 55% 80% at 72% 50%, rgba(245, 166, 35, 0.13) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* Left */
+.launches-hero__content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 480px;
+  z-index: 1;
+}
+
+.launches-hero__label {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #f5a623;
+  text-transform: uppercase;
+}
+
+.launches-hero__title {
+  font-size: 42px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.launches-hero__title--highlight {
+  color: #f5a623;
+}
+
+.launches-hero__subtitle {
+  font-size: 15px;
+  color: #aaa;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.launches-hero__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #f5a623;
+  color: #1a1a1a;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  width: fit-content;
+  margin-top: 8px;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.launches-hero__btn:hover {
+  background: #e0951a;
+  transform: translateY(-1px);
+}
+
+/* Right visual */
+.launches-hero__visual {
+  position: relative;
+  width: 380px;
+  height: 300px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.launches-hero__glow-ring {
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  border: 2px solid rgba(245, 166, 35, 0.3);
+  box-shadow: 0 0 60px rgba(245, 166, 35, 0.2), inset 0 0 60px rgba(245, 166, 35, 0.05);
+  animation: ringPulse 3s ease-in-out infinite;
+}
+
+@keyframes ringPulse {
+  0%, 100% { transform: scale(1); opacity: 0.6; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+
+.launches-hero__products {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.launches-hero__img {
+  position: absolute;
+  object-fit: contain;
+  border-radius: 12px;
+  filter: drop-shadow(0 8px 24px rgba(0,0,0,0.5));
+}
+
+.launches-hero__img--phone {
+  width: 140px;
+  height: 200px;
+  right: 20px;
+  top: 30px;
+  animation: floatA 3.5s ease-in-out infinite;
+  z-index: 3;
+}
+
+.launches-hero__img--headphone {
+  width: 160px;
+  height: 160px;
+  left: 10px;
+  top: 20px;
+  animation: floatB 4s ease-in-out infinite;
+  z-index: 2;
+}
+
+.launches-hero__img--watch {
+  width: 100px;
+  height: 100px;
+  left: 100px;
+  bottom: 20px;
+  animation: floatC 3s ease-in-out infinite;
+  z-index: 4;
+  filter: drop-shadow(0 8px 24px rgba(245, 166, 35, 0.3));
+}
+
+@keyframes floatA {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@keyframes floatB {
+  0%, 100% { transform: translateY(0) rotate(-5deg); }
+  50% { transform: translateY(-14px) rotate(-5deg); }
+}
+@keyframes floatC {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* Particles */
+.launches-hero__particle {
+  position: absolute;
+  border-radius: 50%;
+  background: #f5a623;
+}
+.launches-hero__particle--1 { width: 6px; height: 6px; top: 15%; left: 20%; animation: particleF 4s ease-in-out infinite; opacity: 0.7; }
+.launches-hero__particle--2 { width: 4px; height: 4px; bottom: 20%; left: 5%; animation: particleF 5s ease-in-out 1s infinite; opacity: 0.5; }
+.launches-hero__particle--3 { width: 8px; height: 8px; top: 25%; right: 10%; animation: particleF 3.5s ease-in-out 0.5s infinite; opacity: 0.6; }
+.launches-hero__particle--4 { width: 5px; height: 5px; bottom: 15%; right: 25%; animation: particleF 4.5s ease-in-out 2s infinite; opacity: 0.7; }
+
+@keyframes particleF {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-16px) scale(1.3); }
+}
+
+@media (max-width: 900px) {
+  .launches-hero {
+    flex-direction: column;
+    padding: 48px 24px;
+    text-align: center;
+    gap: 32px;
+  }
+  .launches-hero__btn { align-self: center; }
+  .launches-hero__visual { width: 100%; height: 220px; }
+  .launches-hero__title { font-size: 30px; }
+}

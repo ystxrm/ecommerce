@@ -1,10 +1,13 @@
 import React from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Header from "./components/layout/header";
-import Home from "./pages/home/index";
-import "./App.css";
+import Home from "./pages/home";
+import Categorias from "./pages/categories";
+import Ofertas from "./pages/offers";
+import Lancamentos from "./pages/lancamentos";
 import Footer from "./components/layout/footer";
-import Categorias from "./pages/categories/index";
+import BestSellers from "./pages/bestSellers";
+
 
 
 
@@ -15,9 +18,9 @@ function App() {
       <Routes>
         <Route path="/"             element={<Home />} />
         <Route path="/categorias"   element={<Categorias />} />
-        {/* <Route path="/promocoes"    element={<Promocoes />} /> */}
-        {/* <Route path="/lancamentos"  element={<Lancamentos />} /> */}
-        {/* <Route path="/sobre"        element={<Sobre />} /> */}
+        <Route path="/ofertas"    element={<Ofertas />} /> 
+         <Route path="/lancamentos"  element={<Lancamentos />} /> 
+         <Route path="/mais-vendidos"        element={<BestSellers />} />
       </Routes>
       <Footer />
     </BrowserRouter>
