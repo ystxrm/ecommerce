@@ -1,8 +1,8 @@
 import React, { useState } from "react";
-import "./launchesFilter.css";
+import "./style/offersFilter.css";
 
 const categories = [
-  { id: "all", label: "Todos os lançamentos", icon: "🚀" },
+  { id: "all", label: "Todas as ofertas", icon: "🏷️" },
   { id: "eletronicos", label: "Eletrônicos", icon: "⚡" },
   { id: "celulares", label: "Celulares", icon: "📱" },
   { id: "informatica", label: "Informática", icon: "💻" },
@@ -13,11 +13,11 @@ const categories = [
   { id: "esportes", label: "Esportes e Lazer", icon: "⚽" },
 ];
 
-interface LaunchesFilterProps {
+interface OffersFilterProps {
   onCategoryChange?: (id: string) => void;
 }
 
-const LaunchesFilter: React.FC<LaunchesFilterProps> = ({ onCategoryChange }) => {
+const OffersFilter: React.FC<OffersFilterProps> = ({ onCategoryChange }) => {
   const [active, setActive] = useState("all");
 
   const handleClick = (id: string) => {
@@ -26,16 +26,16 @@ const LaunchesFilter: React.FC<LaunchesFilterProps> = ({ onCategoryChange }) => 
   };
 
   return (
-    <div className="launches-filter">
-      <div className="launches-filter__track">
+    <div className="offers-filter">
+      <div className="offers-filter__track">
         {categories.map((cat) => (
           <button
             key={cat.id}
-            className={`launches-filter__item${active === cat.id ? " launches-filter__item--active" : ""}`}
+            className={`offers-filter__item${active === cat.id ? " offers-filter__item--active" : ""}`}
             onClick={() => handleClick(cat.id)}
           >
-            <span className="launches-filter__icon">{cat.icon}</span>
-            <span className="launches-filter__label">{cat.label}</span>
+            <span className="offers-filter__icon">{cat.icon}</span>
+            <span className="offers-filter__label">{cat.label}</span>
           </button>
         ))}
       </div>
@@ -43,4 +43,4 @@ const LaunchesFilter: React.FC<LaunchesFilterProps> = ({ onCategoryChange }) => 
   );
 };
 
-export default LaunchesFilter;
+export default OffersFilter;

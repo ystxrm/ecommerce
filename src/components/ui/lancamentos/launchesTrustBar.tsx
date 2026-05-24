@@ -1,5 +1,5 @@
 import React from "react";
-import "./launchesTrustBar.css";
+import "./style/launchesTrustBar.css";
 
 const items = [
   {

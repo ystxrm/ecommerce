@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "./launchesGrid.css";
+import "./style/launchesGrid.css";
 
 interface Product {
   id: number;

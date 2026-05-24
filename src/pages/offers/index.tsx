@@ -1,9 +1,9 @@
 import React from "react";
-import OffersHero from "../../components/ui/offersHero";
-import OffersFilter from "../../components/ui/offersFilter";
-import OffersGrid from "../../components/ui/offersgrid";
-import DealOfDay from "../../components/ui/Dealofday";
-import OffersTrustBar from "../../components/ui/offersTrustBar";
+import OffersHero from "../../components/ui/offerss/offersHero";
+import OffersFilter from "../../components/ui/offerss/offersFilter";
+import OffersGrid from "../../components/ui/offerss/offersGrid";
+import DealOfDay from "../../components/ui/offerss/dealOfDay";
+import OffersTrustBar from "../../components/ui/offerss/offersTrustBar";
 
 
 const Ofertas: React.FC = () => {

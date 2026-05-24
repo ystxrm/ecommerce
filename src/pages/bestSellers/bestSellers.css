@@ -1,0 +1,14 @@
+.mais-vendidos__body {
+  display: flex;
+  gap: 32px;
+  padding: 40px 80px;
+  background: #fff;
+  align-items: flex-start;
+}
+
+@media (max-width: 900px) {
+  .mais-vendidos__body {
+    flex-direction: column;
+    padding: 24px 16px;
+  }
+}

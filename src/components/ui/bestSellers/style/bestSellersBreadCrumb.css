@@ -1,0 +1,28 @@
+.bs-breadcrumb {
+  padding: 14px 80px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.bs-breadcrumb__link {
+  color: #888;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.bs-breadcrumb__link:hover { color: #f5a623; }
+
+.bs-breadcrumb__sep { color: #ccc; }
+
+.bs-breadcrumb__current {
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .bs-breadcrumb { padding: 12px 16px; }
+}

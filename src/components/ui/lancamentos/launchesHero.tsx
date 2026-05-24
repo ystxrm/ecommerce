@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import "./launchesHero.css";
+import "./style/launchesHero.css";
 
 const LaunchesHero: React.FC = () => {
   return (

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import "./dealOfDay.css";
+import "./style/dealOfDay.css";
 
 const TARGET_HOURS = 8;
 const TARGET_MINS = 34;

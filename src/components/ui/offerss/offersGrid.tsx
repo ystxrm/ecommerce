@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import "./offersGrid.css";
+import "./style/offersGrid.css";
 
 interface OfferProduct {
   id: number;

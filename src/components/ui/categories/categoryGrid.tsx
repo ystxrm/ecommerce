@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "./categoryGrid.css";
+import "./style/categoryGrid.css";
 
 interface Category {
   name: string;

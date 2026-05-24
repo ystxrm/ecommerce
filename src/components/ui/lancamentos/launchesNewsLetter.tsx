@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "./launchesNewsLetter.css";
+import "./style/launchesNewsLetter.css";
 
 const LaunchesNewsletter: React.FC = () => {
   const [email, setEmail] = useState("");

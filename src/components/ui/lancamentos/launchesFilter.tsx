@@ -1,8 +1,8 @@
 import React, { useState } from "react";
-import "./offersFilter.css";
+import "./style/launchesFilter.css";
 
 const categories = [
-  { id: "all", label: "Todas as ofertas", icon: "🏷️" },
+  { id: "all", label: "Todos os lançamentos", icon: "🚀" },
   { id: "eletronicos", label: "Eletrônicos", icon: "⚡" },
   { id: "celulares", label: "Celulares", icon: "📱" },
   { id: "informatica", label: "Informática", icon: "💻" },
@@ -13,11 +13,11 @@ const categories = [
   { id: "esportes", label: "Esportes e Lazer", icon: "⚽" },
 ];
 
-interface OffersFilterProps {
+interface LaunchesFilterProps {
   onCategoryChange?: (id: string) => void;
 }
 
-const OffersFilter: React.FC<OffersFilterProps> = ({ onCategoryChange }) => {
+const LaunchesFilter: React.FC<LaunchesFilterProps> = ({ onCategoryChange }) => {
   const [active, setActive] = useState("all");
 
   const handleClick = (id: string) => {
@@ -26,16 +26,16 @@ const OffersFilter: React.FC<OffersFilterProps> = ({ onCategoryChange }) => {
   };
 
   return (
-    <div className="offers-filter">
-      <div className="offers-filter__track">
+    <div className="launches-filter">
+      <div className="launches-filter__track">
         {categories.map((cat) => (
           <button
             key={cat.id}
-            className={`offers-filter__item${active === cat.id ? " offers-filter__item--active" : ""}`}
+            className={`launches-filter__item${active === cat.id ? " launches-filter__item--active" : ""}`}
             onClick={() => handleClick(cat.id)}
           >
-            <span className="offers-filter__icon">{cat.icon}</span>
-            <span className="offers-filter__label">{cat.label}</span>
+            <span className="launches-filter__icon">{cat.icon}</span>
+            <span className="launches-filter__label">{cat.label}</span>
           </button>
         ))}
       </div>
@@ -43,4 +43,4 @@ const OffersFilter: React.FC<OffersFilterProps> = ({ onCategoryChange }) => {
   );
 };
 
-export default OffersFilter;
+export default LaunchesFilter;

@@ -1,9 +1,10 @@
 import React from "react";
-import LaunchesHero from "../../components/ui/launchesHero";
-import LaunchesFilter from "../../components/ui/launchesFilter";
-import LaunchesGrid from "../../components/ui/launchesGrid";
-import LaunchesTrustBar from "../../components/ui/launchesTrustBar";
-import LaunchesNewsletter from "../../components/ui/launchesNewsLetter";
+import LaunchesHero from "../../components/ui/lancamentos/launchesHero";
+import LaunchesGrid from "../../components/ui/lancamentos/launchesGrid";
+import LaunchesFilter from "../../components/ui/lancamentos/launchesFilter";
+import LaunchesTrustBar from "../../components/ui/lancamentos/launchesTrustBar";
+import LaunchesNewsletter from "../../components/ui/lancamentos/launchesNewsLetter";
+
 
 
 const Lancamentos: React.FC = () => {
