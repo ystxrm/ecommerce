@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "./CategorySidebar.css";
+import "./categorySidebar.css";
 
 const categories = [
   { label: "Todos os produtos", icon: "⊞", active: true },
