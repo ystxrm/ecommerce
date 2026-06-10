@@ -1,0 +1,108 @@
+.launches-newsletter {
+  background: #111;
+  margin: 0 80px 48px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 36px 48px;
+}
+
+.launches-newsletter__left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.launches-newsletter__icon {
+  width: 56px;
+  height: 56px;
+  background: rgba(245, 166, 35, 0.12);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 1px solid rgba(245, 166, 35, 0.2);
+}
+
+.launches-newsletter__title {
+  font-size: 18px;
+  font-weight: 800;
+  color: #fff;
+  margin: 0 0 4px;
+}
+
+.launches-newsletter__desc {
+  font-size: 13px;
+  color: #aaa;
+  margin: 0;
+  line-height: 1.5;
+  max-width: 360px;
+}
+
+.launches-newsletter__right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.launches-newsletter__input {
+  background: #222;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-size: 14px;
+  color: #fff;
+  width: 280px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.launches-newsletter__input::placeholder {
+  color: #666;
+}
+
+.launches-newsletter__input:focus {
+  border-color: #f5a623;
+}
+
+.launches-newsletter__btn {
+  background: #f5a623;
+  color: #1a1a1a;
+  font-size: 14px;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 28px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.launches-newsletter__btn:hover {
+  background: #e0951a;
+  transform: translateY(-1px);
+}
+
+.launches-newsletter__success {
+  color: #f5a623;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .launches-newsletter {
+    flex-direction: column;
+    margin: 0 16px 40px;
+    padding: 28px 24px;
+    text-align: center;
+    gap: 20px;
+  }
+  .launches-newsletter__left { flex-direction: column; }
+  .launches-newsletter__right { flex-direction: column; width: 100%; }
+  .launches-newsletter__input { width: 100%; }
+  .launches-newsletter__btn { width: 100%; }
+}

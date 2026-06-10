@@ -1,9 +1,9 @@
 import React from "react";
-import HeroBanner from "../../components/ui/heroBanner";
-import TrustBar from "../../components/ui/trustBar";
-import ProductGrid from "../../components/ui/productGrip";
-import PromoBanner from "../../components/ui/promoBanner";
-import FeatureBar from "../../components/ui/featureBar";
+import HeroBanner from "../../components/ui/inicio/heroBanner";
+import TrustBar from "../../components/ui/inicio/trustBar";
+import ProductGrid from "../../components/ui/inicio/productGrip";
+import PromoBanner from "../../components/ui/inicio/promoBanner";
+import FeatureBar from "../../components/ui/inicio/featureBar";
 
 
 const Home: React.FC = () => (

@@ -1,9 +1,9 @@
 import React from "react";
 import "./categories.css";
-import TrustBar from "../../components/ui/trustBar";
-import CategoryHero from "../../components/ui/categoryHero";
-import CategorySidebar from "../../components/ui/categorySidebar";
-import CategoryGrid from "../../components/ui/categoryGrid";
+import TrustBar from "../../components/ui/inicio/trustBar";
+import CategoryHero from "../../components/ui/categories/categoryHero";
+import CategorySidebar from "../../components/ui/categories/categorySidebar";
+import CategoryGrid from "../../components/ui/categories/categoryGrid";
 
 const Categorias: React.FC = () => (
   <div className="categorias-page">

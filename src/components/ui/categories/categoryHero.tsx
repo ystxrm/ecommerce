@@ -1,5 +1,5 @@
 import React from "react";
-import "./CategoryHero.css";
+import "./style/categoryHero.css";
 
 const CategoryHero: React.FC = () => (
   <section className="cat-hero">
